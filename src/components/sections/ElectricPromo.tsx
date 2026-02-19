@@ -1,5 +1,7 @@
 import Link from "next/link"
+import Image from "next/image"
 import mask from "@/assets/Mask_21-scaled-e1758983709900.webp"
+import ceoImage from "@/assets/ceo1.jpeg"
 
 export default function FeaturedContent() {
     return (
@@ -62,14 +64,14 @@ export default function FeaturedContent() {
                                 Our Services
                             </Link>
                             <div className="flex items-center space-x-4">
-                                <div className="w-12 h-12 rounded-full overflow-hidden border-2 border-red-600">
-                                    <img src="https://i.pravatar.cc/150?u=manga" alt="CEO" className="w-full h-full object-cover" />
+                                    <div className="relative w-12 h-12 rounded-full overflow-hidden border-2 border-red-600 shrink-0">
+                                        <Image src={ceoImage} alt="Manga Muhammed - CEO" fill className="object-cover" sizes="48px" />
+                                    </div>
+                                    <div>
+                                        <h5 className="text-sm font-black uppercase tracking-widest tracking-tighter">Manga Muhammed</h5>
+                                        <p className="text-[10px] text-gray-500 italic">Founder & CEO</p>
+                                    </div>
                                 </div>
-                                <div>
-                                    <h5 className="text-sm font-black uppercase tracking-widest tracking-tighter">Aleesha Brown</h5>
-                                    <p className="text-[10px] text-gray-500 italic">Founder & CEO</p>
-                                </div>
-                            </div>
                         </div>
                     </div>
                 </div>
