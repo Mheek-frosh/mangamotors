@@ -7,7 +7,7 @@ export default function FeaturedContent() {
     return (
         <section className="relative py-16 md:py-24 bg-gray-50 dark:bg-neutral-900 overflow-hidden transition-colors duration-300">
             <div className="absolute right-0 top-1/2 -translate-y-1/2 opacity-5 pointer-events-none hidden lg:block">
-                <span className="text-[120px] xl:text-[200px] font-black italic tracking-tighter leading-none whitespace-nowrap text-gray-900 dark:text-white">
+                <span className="text-[120px] xl:text-[200px] font-black italic tracking-tighter leading-none whitespace-nowrap text-slate-100 dark:text-white">
                     MANGA MOTORS
                 </span>
             </div>
@@ -33,12 +33,12 @@ export default function FeaturedContent() {
                     <div className="space-y-8">
                         <div className="space-y-4">
                             <h2 className="text-xs font-black uppercase tracking-[0.5em] text-red-600">The Modern Way</h2>
-                            <h3 className="text-3xl md:text-5xl lg:text-6xl font-black italic uppercase tracking-tighter leading-none text-gray-900 dark:text-white">
+                            <h3 className="text-3xl md:text-5xl lg:text-6xl font-black italic uppercase tracking-tighter leading-none text-slate-900 dark:text-white">
                                 Best Solution Provides <br /> <span className="text-red-600">Electric</span> Vehicle
                             </h3>
                         </div>
 
-                        <p className="text-gray-600 dark:text-gray-400 leading-relaxed text-base md:text-lg">
+                        <p className="text-slate-600 dark:text-gray-400 leading-relaxed text-base md:text-lg">
                             Car Dealer is the most enticing, creative, modern and multipurpose auto dealer Premium WordPress Theme. Suitable for any car dealer websites, business or corporate websites.
                         </p>
 
@@ -46,15 +46,15 @@ export default function FeaturedContent() {
                             <div className="flex items-center space-x-6 group">
                                 <div className="w-px h-12 bg-red-600 group-hover:h-16 transition-all duration-500" />
                                 <div>
-                                    <h4 className="text-sm font-black uppercase tracking-widest mb-1 text-gray-900 dark:text-white">Online Appointment</h4>
-                                    <p className="text-xs text-gray-500">Easy booking system</p>
+                                    <h4 className="text-sm font-black uppercase tracking-widest mb-1 text-slate-900 dark:text-white">Online Appointment</h4>
+                                    <p className="text-xs text-slate-500 dark:text-gray-500">Easy booking system</p>
                                 </div>
                             </div>
                             <div className="flex items-center space-x-6 group">
                                 <div className="w-px h-12 bg-red-600 group-hover:h-16 transition-all duration-500" />
                                 <div>
-                                    <h4 className="text-sm font-black uppercase tracking-widest mb-1 text-gray-900 dark:text-white">Auto Rent Services</h4>
-                                    <p className="text-xs text-gray-500">Premium car rentals</p>
+                                    <h4 className="text-sm font-black uppercase tracking-widest mb-1 text-slate-900 dark:text-white">Auto Rent Services</h4>
+                                    <p className="text-xs text-slate-500 dark:text-gray-500">Premium car rentals</p>
                                 </div>
                             </div>
                         </div>
@@ -68,8 +68,8 @@ export default function FeaturedContent() {
                                         <Image src={ceoImage} alt="Manga Muhammed - CEO" fill className="object-cover" sizes="48px" />
                                     </div>
                                     <div>
-                                        <h5 className="text-sm font-black uppercase tracking-widest tracking-tighter">Manga Muhammed</h5>
-                                        <p className="text-[10px] text-gray-500 italic">Founder & CEO</p>
+                                        <h5 className="text-sm font-black uppercase tracking-widest tracking-tighter text-slate-900 dark:text-white">Manga Muhammed</h5>
+                                        <p className="text-[10px] text-slate-500 dark:text-gray-500 italic">Founder & CEO</p>
                                     </div>
                                 </div>
                         </div>

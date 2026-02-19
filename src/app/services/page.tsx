@@ -33,34 +33,34 @@ export const metadata = {
 
 export default function ServicesPage() {
     return (
-        <div className="min-h-screen bg-gray-100 dark:bg-black text-gray-900 dark:text-white transition-colors duration-300">
+        <div className="min-h-screen bg-white dark:bg-black text-slate-900 dark:text-white transition-colors duration-300">
             <Header />
 
             <main className="pt-24 md:pt-32 pb-16">
                 <div className="container mx-auto px-4 mb-16">
-                    <h1 className="text-3xl md:text-5xl font-black italic uppercase tracking-tighter">
+                    <h1 className="text-3xl md:text-5xl font-black italic uppercase tracking-tighter text-slate-900 dark:text-white">
                         Our <span className="text-red-600">Services</span>
                     </h1>
-                    <p className="mt-4 text-gray-600 dark:text-gray-400 max-w-2xl">
+                    <p className="mt-4 text-slate-600 dark:text-gray-400 max-w-2xl">
                         From maintenance to financing, we provide comprehensive automotive solutions for every need.
                     </p>
                 </div>
 
-                <section className="py-12 md:py-16 bg-gray-50 dark:bg-neutral-900">
+                <section className="py-12 md:py-16 bg-white dark:bg-neutral-900">
                     <div className="container mx-auto px-4">
                         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-10">
                             {services.map((service, index) => (
                                 <div
                                     key={index}
-                                    className="group bg-white dark:bg-black/40 border border-gray-200 dark:border-white/5 p-8 md:p-10 hover:border-red-600/50 transition-all duration-500 hover:-translate-y-1 shadow-sm dark:shadow-none"
+                                    className="group bg-white dark:bg-black/40 border border-slate-200 dark:border-white/5 p-8 md:p-10 hover:border-red-600/50 transition-all duration-500 hover:-translate-y-1 shadow-lg shadow-slate-200/50 dark:shadow-none"
                                 >
                                     <div className="w-16 h-16 bg-red-600/10 rounded-full flex items-center justify-center mb-6 group-hover:bg-red-600 transition-colors duration-500">
                                         <service.icon className="text-red-600 group-hover:text-white transition-colors duration-500" size={32} />
                                     </div>
-                                    <h3 className="text-sm font-black uppercase tracking-widest mb-4 text-gray-900 dark:text-white group-hover:text-red-500 transition-colors">
+                                    <h3 className="text-sm font-black uppercase tracking-widest mb-4 text-slate-900 dark:text-white group-hover:text-red-500 transition-colors">
                                         {service.title}
                                     </h3>
-                                    <p className="text-gray-600 dark:text-gray-400 text-sm leading-relaxed mb-6">
+                                    <p className="text-slate-600 dark:text-gray-400 text-sm leading-relaxed mb-6">
                                         {service.description}
                                     </p>
                                     <Link

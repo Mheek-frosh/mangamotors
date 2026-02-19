@@ -2,7 +2,7 @@
 
 import Link from "next/link"
 import { Phone, Search, Menu, Sun, Moon, X } from "lucide-react"
-import { useTheme } from "@/components/ThemeProvider"
+import { useTheme } from "next-themes"
 import { useEffect, useState } from "react"
 
 const navItems = [
@@ -14,30 +14,21 @@ const navItems = [
 ]
 
 export default function Header() {
-    const { theme, setTheme } = useTheme()
+    const { resolvedTheme, setTheme } = useTheme()
     const [mounted, setMounted] = useState(false)
     const [mobileMenuOpen, setMobileMenuOpen] = useState(false)
-    const [resolvedDark, setResolvedDark] = useState(false)
 
     useEffect(() => {
         setMounted(true)
     }, [])
 
-    useEffect(() => {
-        const check = () => setResolvedDark(document.documentElement.classList.contains("dark"))
-        check()
-        const obs = new MutationObserver(check)
-        obs.observe(document.documentElement, { attributes: true, attributeFilter: ["class"] })
-        return () => obs.disconnect()
-    }, [theme])
-
-    const isDark = theme === "dark" || (theme === "system" && resolvedDark)
+    const isDark = resolvedTheme === "dark"
 
     return (
-        <header className="fixed w-full z-50 bg-white/90 dark:bg-black/50 backdrop-blur-md border-b border-gray-200 dark:border-white/5 transition-all duration-300">
+        <header className="fixed w-full z-50 bg-white dark:bg-black/50 backdrop-blur-md border-b border-slate-200 dark:border-white/5 transition-all duration-300 shadow-sm dark:shadow-none">
             <div className="container mx-auto px-4">
                 {/* Top bar */}
-                <div className="hidden lg:flex justify-between items-center py-2 border-b border-gray-200 dark:border-white/5 text-[10px] uppercase tracking-widest text-gray-600 dark:text-gray-400 font-bold">
+                <div className="hidden lg:flex justify-between items-center py-2 border-b border-slate-200 dark:border-white/5 text-[10px] uppercase tracking-widest text-slate-600 dark:text-gray-400 font-bold">
                     <div className="flex space-x-6">
                         <span>Welcome to Manga Motors Autos</span>
                         <span>Monday - Saturday: 9:00AM - 8:00PM</span>
@@ -57,12 +48,12 @@ export default function Header() {
                 {/* Main Nav */}
                 <div className="flex justify-between items-center py-4 lg:py-6">
                     <Link href="/" className="group">
-                        <span className="text-2xl md:text-3xl font-black italic tracking-tighter text-black dark:text-white">
+                        <span className="text-2xl md:text-3xl font-black italic tracking-tighter text-slate-900 dark:text-white">
                             MANGA <span className="text-red-600 group-hover:text-red-500 transition-colors">MOTORS</span>
                         </span>
                     </Link>
 
-                    <nav className="hidden lg:flex items-center space-x-8 xl:space-x-10 text-[11px] uppercase tracking-[0.2em] font-black text-black dark:text-white">
+                    <nav className="hidden lg:flex items-center space-x-8 xl:space-x-10 text-[11px] uppercase tracking-[0.2em] font-black text-slate-900 dark:text-white">
                         {navItems.map((item) => (
                             <Link
                                 key={item.name}
@@ -77,19 +68,20 @@ export default function Header() {
                     <div className="flex items-center space-x-4 md:space-x-6">
                         {mounted && (
                             <button
+                                type="button"
                                 onClick={() => setTheme(isDark ? "light" : "dark")}
-                                className="p-2 hover:bg-gray-100 dark:hover:bg-white/10 rounded-full transition-colors"
+                                className="p-2 hover:bg-slate-100 dark:hover:bg-white/10 rounded-full transition-colors cursor-pointer"
                                 aria-label={isDark ? "Switch to light theme" : "Switch to dark theme"}
                             >
-                                {isDark ? <Sun size={20} className="text-white" /> : <Moon size={20} className="text-gray-700" />}
+                                {isDark ? <Sun size={20} className="text-amber-300" /> : <Moon size={20} className="text-slate-600" />}
                             </button>
                         )}
-                        <button className="text-black dark:text-white hover:text-red-600 transition-colors p-2 md:p-0">
+                        <button className="text-slate-900 dark:text-white hover:text-red-600 transition-colors p-2 md:p-0">
                             <Search size={20} strokeWidth={3} />
                         </button>
                         <button
                             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-                            className="lg:hidden text-black dark:text-white p-2"
+                            className="lg:hidden text-slate-900 dark:text-white p-2"
                             aria-label="Toggle menu"
                         >
                             {mobileMenuOpen ? <X size={24} strokeWidth={3} /> : <Menu size={24} strokeWidth={3} />}
@@ -105,14 +97,14 @@ export default function Header() {
 
                 {/* Mobile Menu */}
                 {mobileMenuOpen && (
-                    <nav className="lg:hidden py-4 border-t border-gray-200 dark:border-white/10">
+                    <nav className="lg:hidden py-4 border-t border-slate-200 dark:border-white/10">
                         <div className="flex flex-col space-y-1">
                             {navItems.map((item) => (
                                 <Link
                                     key={item.name}
                                     href={item.href}
                                     onClick={() => setMobileMenuOpen(false)}
-                                    className="py-3 px-2 text-[11px] uppercase tracking-[0.2em] font-black text-black dark:text-white hover:text-red-600 hover:bg-gray-100 dark:hover:bg-white/5 transition-colors rounded"
+                                    className="py-3 px-2 text-[11px] uppercase tracking-[0.2em] font-black text-slate-900 dark:text-white hover:text-red-600 hover:bg-slate-100 dark:hover:bg-white/5 transition-colors rounded"
                                 >
                                     {item.name}
                                 </Link>

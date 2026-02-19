@@ -10,7 +10,7 @@ import herocar from "@/assets/herocar.png"
 
 export default function Home() {
     return (
-        <div className="min-h-screen bg-gray-100 dark:bg-black text-gray-900 dark:text-white transition-colors duration-300">
+        <div className="min-h-screen bg-white dark:bg-black text-slate-900 dark:text-white transition-colors duration-300">
             <Header />
 
             <main>
@@ -22,7 +22,7 @@ export default function Home() {
                         {/* Red Curve/Shape at Bottom */}
                         <div className="absolute bottom-0 left-0 right-0 h-[30vh] sm:h-[35vh] md:h-[45vh] bg-[#e63334] dark:bg-red-900 [clip-path:polygon(0_20%,100%_0,100%_100%,0%_100%)] transition-colors duration-500" />
                         <div className="absolute top-20 right-2 md:right-10 opacity-5 hidden sm:block">
-                            <span className="text-[8rem] sm:text-[12rem] md:text-[15rem] font-black text-black dark:text-white">CARS</span>
+                            <span className="text-[8rem] sm:text-[12rem] md:text-[15rem] font-black text-slate-800 dark:text-white">CARS</span>
                         </div>
                     </div>
 
@@ -39,11 +39,11 @@ export default function Home() {
                                 <span className="text-[#e63334]">Looking For</span>
                             </h1>
 
-                            <p className="text-slate-500 dark:text-gray-400 max-w-md text-base md:text-lg leading-relaxed">
+                            <p className="text-slate-600 dark:text-gray-400 max-w-md text-base md:text-lg leading-relaxed">
                                 Manga Motors is Nigeria's most trusted luxury car dealer, providing premium vehicles and exceptional services to our elite clientele.
                             </p>
 
-                            <button className="bg-slate-900 dark:bg-white text-white dark:text-black px-8 py-4 md:px-10 md:py-5 text-xs md:text-sm font-black uppercase tracking-widest hover:bg-[#e63334] dark:hover:bg-[#e63334] hover:text-white transition-all duration-300">
+                            <button className="bg-slate-900 dark:bg-white text-white dark:text-slate-900 px-8 py-4 md:px-10 md:py-5 text-xs md:text-sm font-black uppercase tracking-widest hover:bg-[#e63334] dark:hover:bg-[#e63334] hover:text-white transition-all duration-300">
                                 More Information
                             </button>
                         </div>

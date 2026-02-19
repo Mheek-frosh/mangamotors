@@ -1,11 +1,10 @@
-:HL["/_next/static/chunks/dfe6e37338a0dbc0.css","style"]
+:HL["/_next/static/chunks/45426a71492c7410.css","style"]
 :HL["/_next/static/media/herocar.1172b91e.png","image"]
 :HL["/_next/static/media/Mask_21-scaled-e1758983709900.9acd3823.webp","image"]
-:HL["https://i.pravatar.cc/150?u=manga","image"]
 :HL["https://i.pravatar.cc/150?u=james","image"]
-:HL["https://i.pravatar.cc/150?u=sarah","image"]
 :HL["https://cardealer.potenzaglobalsolutions.com/elementor/wp-content/uploads/sites/2/2021/05/blog4.jpg","image"]
 :HL["https://cardealer.potenzaglobalsolutions.com/elementor/wp-content/uploads/sites/2/2021/05/blog2.jpg","image"]
+:HL["https://i.pravatar.cc/150?u=sarah","image"]
 :HL["https://i.pravatar.cc/150?u=michael","image"]
 :HL["https://cardealer.potenzaglobalsolutions.com/elementor/wp-content/uploads/sites/2/2021/05/blog3.jpg","image"]
-0:{"buildId":"JJJNompM9qThdiqgyEExw","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
+0:{"buildId":"GgrglX2pkQvA6z6lVdDWv","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":true},"staleTime":300}

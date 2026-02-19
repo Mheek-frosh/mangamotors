@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { ReactNode } from "react";
 import "./globals.css";
 
-import { ThemeProvider } from "@/components/ThemeProvider";
+import { ThemeProvider } from "next-themes";
 
 export const metadata: Metadata = {
     title: "Manga Motors Autos | Premium Car Dealer",
@@ -17,7 +17,7 @@ export default function RootLayout({
     return (
         <html lang="en" suppressHydrationWarning>
             <body>
-                <ThemeProvider defaultTheme="system" storageKey="vite-ui-theme">
+                <ThemeProvider attribute="class" defaultTheme="system" enableSystem storageKey="manga-motors-theme">
                     {children}
                 </ThemeProvider>
             </body>

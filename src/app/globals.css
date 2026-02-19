@@ -2,14 +2,29 @@
 
 @import "tailwindcss";
 
+/* Tailwind v4: enable class-based dark mode (toggle adds .dark to html) */
+@custom-variant dark (&:where(.dark, .dark *));
+
 :root {
   --background: #ffffff;
-  --foreground: #0a0a0a;
+  --foreground: #0f172a;
+  --muted: #475569;
+  --muted-foreground: #64748b;
+  --card: #ffffff;
+  --card-foreground: #0f172a;
+  --border: #e2e8f0;
+  color-scheme: light;
 }
 
 .dark {
   --background: #0a0a0a;
   --foreground: #ededed;
+  --muted: #a3a3a3;
+  --muted-foreground: #737373;
+  --card: #171717;
+  --card-foreground: #ededed;
+  --border: rgba(255, 255, 255, 0.1);
+  color-scheme: dark;
 }
 
 body {

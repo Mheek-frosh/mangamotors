@@ -103,7 +103,7 @@ self.__SERVER_FILES_MANIFEST={
         "transform": "lodash/{{member}}"
       }
     },
-    "outputFileTracingRoot": "C:\\Users\\hp\\Desktop\\sarkinmotas",
+    "outputFileTracingRoot": "C:\\Users\\hp\\Desktop\\mangamotors",
     "cacheComponents": false,
     "cacheLife": {
       "default": {
@@ -296,11 +296,11 @@ self.__SERVER_FILES_MANIFEST={
     "bundlePagesRouterDependencies": false,
     "configFileName": "next.config.js",
     "turbopack": {
-      "root": "C:\\Users\\hp\\Desktop\\sarkinmotas"
+      "root": "C:\\Users\\hp\\Desktop\\mangamotors"
     },
     "distDirRoot": ".next"
   },
-  "appDir": "C:\\Users\\hp\\Desktop\\sarkinmotas",
+  "appDir": "C:\\Users\\hp\\Desktop\\mangamotors",
   "relativeAppDir": "",
   "files": [
     ".next\\routes-manifest.json",
